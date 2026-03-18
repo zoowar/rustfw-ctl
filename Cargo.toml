@@ -1,0 +1,21 @@
+[package]
+name        = "rustfw-ctl"
+version     = "0.1.0"
+edition     = "2024"
+description = "Userspace control tool for the rustfw kernel module"
+license     = "GPL-2.0-or-later"
+
+[[bin]]
+name = "rustfw-ctl"
+path = "src/main.rs"
+
+[dependencies]
+# Argument parsing
+clap = { version = "4", features = ["derive"] }
+
+# Terminal colour / table output
+colored   = "2"
+tabled    = "0.15"
+
+# Error handling
+anyhow = "1"
